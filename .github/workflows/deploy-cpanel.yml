@@ -1,0 +1,49 @@
+name: Deploy Torvexsa to cPanel (Delta Diff)
+
+on:
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: cpanel-deploy-main
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Build & Delta-Deploy to cPanel
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup PHP 8.3
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: mbstring, xml, ctype, iconv, intl, pdo_mysql, openssl, tokenizer, fileinfo
+          coverage: none
+
+      - name: Install Composer dependencies (Production)
+        run: composer install --no-dev --prefer-dist --optimize-autoloader --no-interaction
+
+      - name: Delta Diff Sync to cPanel via FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          port: ${{ secrets.FTP_PORT || '21' }}
+          server-dir: ${{ secrets.FTP_SERVER_DIR }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.github/**
+            **/node_modules/**
+            **/tests/**
+            **/.env
+            **/.env.*
+            **/storage/logs/*.log
+            **/database/*.sqlite
+          dangerous-clean-slate: false
