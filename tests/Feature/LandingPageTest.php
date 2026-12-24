@@ -54,4 +54,17 @@ class LandingPageTest extends TestCase
             'email' => 'updates@example.com',
         ]);
     }
+
+    public function test_vexai_demo_page_and_migration_runner_render(): void
+    {
+        $this->get('/vexai-v1')
+            ->assertStatus(200)
+            ->assertSee('VexAI v1 Chat')
+            ->assertSee('NeMo Agent Toolkit');
+
+        $this->get('/system/migrations')
+            ->assertStatus(200)
+            ->assertSee('cPanel Migration Runner')
+            ->assertSee('Run Pending Migrations');
+    }
 }

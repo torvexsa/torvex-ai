@@ -32,6 +32,7 @@
           <li><a class="menu__link" href="#capabilities">Capabilities</a></li>
           <li><a class="menu__link" href="#incident-lab">Incident Lab</a></li>
           <li><a class="menu__link" href="#nvidia-showcase">NVIDIA Stack</a></li>
+          <li><a class="menu__link" href="{{ route('vexai.show') }}">VexAI v1</a></li>
           <li><a class="menu__link" href="#pricing">Pricing</a></li>
           <li><a class="menu__link" href="#faq">FAQ</a></li>
           <li><a class="menu__link" href="#contact">Contact</a></li>
@@ -603,6 +604,9 @@
         <p class="nvidia-note">
           <strong>Technical Positioning Note:</strong> NeMo Agent Toolkit, Nemotron, NIM, Triton, and RAPIDS are presented exclusively as a technical showcase for AI infrastructure positioning and awareness, and are not deployed as runtime dependencies inside the core Torvexsa web application.
         </p>
+        <div style="text-align:center;margin-top:20px;">
+          <a class="btn-x btn-x--accent" href="{{ route('vexai.show') }}">Explore VexAI v1 Chat Demo</a>
+        </div>
       </div>
     </section>
 

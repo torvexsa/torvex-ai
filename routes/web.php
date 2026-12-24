@@ -7,12 +7,19 @@ use App\Http\Controllers\Dashboard\OperationalEventController;
 use App\Http\Controllers\Dashboard\ReliabilityReportController;
 use App\Http\Controllers\Dashboard\ServiceRegistryController;
 use App\Http\Controllers\LandingController;
+use App\Http\Controllers\MigrationRunnerController;
 use Illuminate\Support\Facades\Route;
 
-// Public Product Landing Page
+// Public Product Landing Page & VexAI v1 Demo Showcase
 Route::get('/', [LandingController::class, 'index'])->name('home');
+Route::view('/vexai-v1', 'landing.vexai')->name('vexai.show');
 Route::post('/demo-request', [LandingController::class, 'storeDemoRequest'])->name('demo.store');
 Route::post('/newsletter', [LandingController::class, 'subscribeNewsletter'])->name('newsletter.store');
+
+// cPanel Migration Runner
+Route::get('/system/migrations', [MigrationRunnerController::class, 'index'])->name('system.migrations');
+Route::post('/system/migrations/run', [MigrationRunnerController::class, 'run'])->name('system.migrations.run');
+Route::post('/system/migrations/seed', [MigrationRunnerController::class, 'seed'])->name('system.migrations.seed');
 
 // Authentication
 Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
