@@ -28,15 +28,15 @@
       <div class="px-alert">Database connected. {{ count($ranMigrations) }} migrations ran · {{ count($pendingFiles) }} pending.</div>
     @endif
 
-    @if(session('migration_output'))
+    @if(!empty($migrationOutput))
       <div class="px-card">
         <div class="px-card-head"><h3>Artisan Output</h3></div>
-        <pre style="margin:0;padding:14px;border-radius:10px;background:#0D1117;color:#E2E8F0;font-family:var(--px-mono);font-size:12px;overflow-x:auto;">{{ session('migration_output') }}</pre>
+        <pre style="margin:0;padding:14px;border-radius:10px;background:#0D1117;color:#E2E8F0;font-family:var(--px-mono);font-size:12px;overflow-x:auto;">{{ $migrationOutput }}</pre>
       </div>
     @endif
 
-    @if($errors->any())
-      <div class="px-alert px-alert--err">{{ $errors->first() }}</div>
+    @if(!empty($actionError))
+      <div class="px-alert px-alert--err">{{ $actionError }}</div>
     @endif
 
     <div class="px-card">
@@ -48,13 +48,10 @@
       </div>
 
       <form method="POST" action="{{ route('system.migrations.run') }}" style="display:grid;gap:14px;">
-        @csrf
-        @if(!auth()->check() || auth()->user()->role !== 'admin')
-          <div class="px-field">
-            <label for="access_key">Migration Access Key (<code>MIGRATION_KEY</code> in .env)</label>
-            <input class="px-input" id="access_key" name="access_key" type="password" placeholder="Enter MIGRATION_KEY" required>
-          </div>
-        @endif
+        <div class="px-field">
+          <label for="access_key">Migration Access Key (<code>MIGRATION_KEY</code> in .env)</label>
+          <input class="px-input" id="access_key" name="access_key" type="password" placeholder="Enter MIGRATION_KEY" required>
+        </div>
         <div style="display:flex;flex-wrap:wrap;gap:10px;">
           <button class="px-btn px-btn--primary" type="submit">Run Pending Migrations</button>
           <button class="px-btn px-btn--ghost" type="submit" formaction="{{ route('system.migrations.seed') }}">Seed Initial Demo Data</button>

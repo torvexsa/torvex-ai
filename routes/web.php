@@ -16,10 +16,16 @@ Route::view('/vexai-v1', 'landing.vexai')->name('vexai.show');
 Route::post('/demo-request', [LandingController::class, 'storeDemoRequest'])->name('demo.store');
 Route::post('/newsletter', [LandingController::class, 'subscribeNewsletter'])->name('newsletter.store');
 
-// cPanel Migration Runner
-Route::get('/system/migrations', [MigrationRunnerController::class, 'index'])->name('system.migrations');
-Route::post('/system/migrations/run', [MigrationRunnerController::class, 'run'])->name('system.migrations.run');
-Route::post('/system/migrations/seed', [MigrationRunnerController::class, 'seed'])->name('system.migrations.seed');
+// cPanel Migration Runner (stateless so it works even before the sessions table is migrated)
+Route::withoutMiddleware([
+    \Illuminate\Session\Middleware\StartSession::class,
+    \Illuminate\View\Middleware\ShareErrorsFromSession::class,
+    \Illuminate\Foundation\Http\Middleware\PreventRequestForgery::class,
+])->group(function () {
+    Route::get('/system/migrations', [MigrationRunnerController::class, 'index'])->name('system.migrations');
+    Route::post('/system/migrations/run', [MigrationRunnerController::class, 'run'])->name('system.migrations.run');
+    Route::post('/system/migrations/seed', [MigrationRunnerController::class, 'seed'])->name('system.migrations.seed');
+});
 
 // Authentication
 Route::get('/login', [AuthController::class, 'showLogin'])->name('login');

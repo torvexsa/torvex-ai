@@ -2,7 +2,6 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Auth;
@@ -13,6 +12,43 @@ use Illuminate\View\View;
 class MigrationRunnerController extends Controller
 {
     public function index(): View
+    {
+        return $this->renderPage();
+    }
+
+    public function run(Request $request): View
+    {
+        if (! $this->isAuthorized($request)) {
+            return $this->renderPage(null, 'Invalid migration access key.');
+        }
+
+        try {
+            Artisan::call('migrate', ['--force' => true]);
+            $output = trim(Artisan::output());
+
+            return $this->renderPage($output ?: 'Migrations executed.');
+        } catch (\Throwable $e) {
+            return $this->renderPage(null, $e->getMessage());
+        }
+    }
+
+    public function seed(Request $request): View
+    {
+        if (! $this->isAuthorized($request)) {
+            return $this->renderPage(null, 'Invalid migration access key.');
+        }
+
+        try {
+            Artisan::call('db:seed', ['--force' => true]);
+            $output = trim(Artisan::output());
+
+            return $this->renderPage($output ?: 'Database seeded successfully.');
+        } catch (\Throwable $e) {
+            return $this->renderPage(null, $e->getMessage());
+        }
+    }
+
+    private function renderPage(?string $migrationOutput = null, ?string $actionError = null): View
     {
         $dbConnected = true;
         $dbError = null;
@@ -35,45 +71,25 @@ class MigrationRunnerController extends Controller
             $dbError = $e->getMessage();
         }
 
-        return view('system.migrations', compact('dbConnected', 'dbError', 'migrationFiles', 'ranMigrations', 'pendingFiles'));
-    }
-
-    public function run(Request $request): RedirectResponse
-    {
-        if (! $this->isAuthorized($request)) {
-            return back()->withErrors(['access_key' => 'Invalid migration access key.']);
-        }
-
-        try {
-            Artisan::call('migrate', ['--force' => true]);
-            $output = trim(Artisan::output());
-
-            return back()->with('migration_output', $output ?: 'Migrations executed.');
-        } catch (\Throwable $e) {
-            return back()->withErrors(['migration_error' => $e->getMessage()]);
-        }
-    }
-
-    public function seed(Request $request): RedirectResponse
-    {
-        if (! $this->isAuthorized($request)) {
-            return back()->withErrors(['access_key' => 'Invalid migration access key.']);
-        }
-
-        try {
-            Artisan::call('db:seed', ['--force' => true]);
-            $output = trim(Artisan::output());
-
-            return back()->with('migration_output', $output ?: 'Database seeded successfully.');
-        } catch (\Throwable $e) {
-            return back()->withErrors(['migration_error' => $e->getMessage()]);
-        }
+        return view('system.migrations', compact(
+            'dbConnected',
+            'dbError',
+            'migrationFiles',
+            'ranMigrations',
+            'pendingFiles',
+            'migrationOutput',
+            'actionError'
+        ));
     }
 
     private function isAuthorized(Request $request): bool
     {
-        if (Auth::check() && Auth::user()->role === 'admin') {
-            return true;
+        try {
+            if (Auth::check() && Auth::user()->role === 'admin') {
+                return true;
+            }
+        } catch (\Throwable) {
+            // Ignore auth/session lookup if tables are not migrated yet
         }
 
         $expected = (string) env('MIGRATION_KEY', 'torvexsa-migrate-2026');
