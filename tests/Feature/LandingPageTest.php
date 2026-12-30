@@ -17,9 +17,13 @@ class LandingPageTest extends TestCase
 
         $response->assertStatus(200);
         $response->assertSee('Torvexsa');
+        $response->assertSee('TorReliOps');
+        $response->assertSee('Keep Cloud Operations');
         $response->assertSee('INC-4092');
-        $response->assertSee('NeMo Agent Toolkit');
+        $response->assertSee('Daniel Morgan');
+        $response->assertSee('$49');
         $response->assertSee('Tharunika Yazhini');
+        $response->assertDontSee('id="nvidia-showcase"');
     }
 
     public function test_demo_request_can_be_submitted(): void

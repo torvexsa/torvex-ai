@@ -31,7 +31,7 @@
           <li><a class="menu__link is-active" href="#platform">Platform</a></li>
           <li><a class="menu__link" href="#capabilities">Capabilities</a></li>
           <li><a class="menu__link" href="#incident-lab">Incident Lab</a></li>
-          <li><a class="menu__link" href="#nvidia-showcase">NVIDIA Stack</a></li>
+          <li><a class="menu__link" href="#testimonials">Testimonials</a></li>
           <li><a class="menu__link" href="{{ route('vexai.show') }}">VexAI v1</a></li>
           <li><a class="menu__link" href="#pricing">Pricing</a></li>
           <li><a class="menu__link" href="#faq">FAQ</a></li>
@@ -62,12 +62,12 @@
 
         <div class="hero-s__left">
           <div class="hero-s__meta">
-            <span>AI Cloud Reliability &amp; Incident Intelligence</span>
+            <span>TorReliOps · AI Cloud Reliability &amp; Incident Intelligence</span>
             <span>Est. Nov 2023</span>
           </div>
-          <h1>Keep cloud services <span class="serif">resilient,</span> traceable and calm 24/7</h1>
+          <h1>Keep Cloud Operations <span class="serif">Clear</span> and Reliable.</h1>
           <p class="hero-s__text">
-            Torvexsa unifies service inventories, incident records, operational events, and reliability analytics inside one structured workspace—built for SRE, DevOps, and platform operations teams.
+            Manage cloud services, track incidents, and organise updates in one place. Torvexsa helps teams monitor service issues and improve operational visibility.
           </p>
           <div class="hero-s__buttons">
             <a class="btn-x btn-x--accent" href="#incident-lab">
@@ -237,7 +237,7 @@
       <div class="wrap">
         <div class="sec-head sec-head--center">
           <span class="eyebrow">Core Capabilities</span>
-          <h2>Built for <span class="serif grad-text">reliability teams,</span> engineered for clarity</h2>
+          <h2>Everything You Need to <span class="serif grad-text">Manage Cloud Reliability</span></h2>
         </div>
 
         <div class="fx">
@@ -359,9 +359,9 @@
         <div class="sec-head">
           <div>
             <span class="eyebrow">Incident Intelligence</span>
-            <h2>Inspect a full <span class="serif grad-text">incident timeline</span></h2>
+            <h2>Understand Incidents and <span class="serif grad-text">Improve Decisions</span></h2>
           </div>
-          <p>See how Torvexsa connects alert references, responder notes, operational events, and root-cause summaries.</p>
+          <p>Keep incident records organised, track updates, and review past issues. Torvexsa helps teams make better operational decisions.</p>
         </div>
 
         <div class="vplay">
@@ -518,98 +518,6 @@
       </div>
     </section>
 
-    <!-- ===== NVIDIA Technical Showcase (#nvidia-showcase) ===== -->
-    <section class="sec sec--surface" id="nvidia-showcase">
-      <div class="wrap">
-        <div class="sec-head sec-head--center">
-          <span class="eyebrow">Technical Showcase</span>
-          <h2>Positioned for the <span class="serif grad-text">NVIDIA AI ecosystem</span></h2>
-          <p>Illustrating Torvexsa’s technical alignment with accelerated AI infrastructure, inference, and intelligent operational workflows.</p>
-        </div>
-
-        <div class="industries">
-          <article class="industry">
-            <div class="industry__top">
-              <span class="ico ico--c2">NA</span>
-              <span class="pill">Agent Workflows</span>
-            </div>
-            <div>
-              <h3>NeMo Agent Toolkit</h3>
-              <p>Framework for developing, profiling, and evaluating multi-step AI agent workflows across cloud operations.</p>
-              <span class="industry__stat">Workflow Evaluation</span>
-            </div>
-          </article>
-
-          <article class="industry">
-            <div class="industry__top">
-              <span class="ico ico--c1">NM</span>
-              <span class="pill">Reasoning Models</span>
-            </div>
-            <div>
-              <h3>NVIDIA Nemotron</h3>
-              <p>Family of language and reasoning models designed for structured summarization and operational intelligence.</p>
-              <span class="industry__stat">Language &amp; Reasoning</span>
-            </div>
-          </article>
-
-          <article class="industry">
-            <div class="industry__top">
-              <span class="ico ico--c4">IM</span>
-              <span class="pill">Microservices</span>
-            </div>
-            <div>
-              <h3>NVIDIA NIM</h3>
-              <p>Containerized inference microservices for deploying foundation models with enterprise-grade APIs.</p>
-              <span class="industry__stat">Inference Microservices</span>
-            </div>
-          </article>
-
-          <article class="industry">
-            <div class="industry__top">
-              <span class="ico ico--c3">TR</span>
-              <span class="pill">Model Serving</span>
-            </div>
-            <div>
-              <h3>NVIDIA Triton</h3>
-              <p>High-throughput inference server for serving AI models across GPU and CPU cloud infrastructure.</p>
-              <span class="industry__stat">Inference Server</span>
-            </div>
-          </article>
-
-          <article class="industry">
-            <div class="industry__top">
-              <span class="ico ico--c5">RP</span>
-              <span class="pill">Data Analytics</span>
-            </div>
-            <div>
-              <h3>NVIDIA RAPIDS</h3>
-              <p>GPU-accelerated data science and analytics libraries for large-scale incident pattern exploration.</p>
-              <span class="industry__stat">Accelerated Analytics</span>
-            </div>
-          </article>
-
-          <article class="industry">
-            <div class="industry__top">
-              <span class="ico ico--c6">TX</span>
-              <span class="pill">Core Application</span>
-            </div>
-            <div>
-              <h3>Laravel + SQL Backbone</h3>
-              <p>Torvexsa’s production web application runs on PHP/Laravel and MySQL for deterministic, auditable reliability records.</p>
-              <span class="industry__stat">Production Core</span>
-            </div>
-          </article>
-        </div>
-
-        <p class="nvidia-note">
-          <strong>Technical Positioning Note:</strong> NeMo Agent Toolkit, Nemotron, NIM, Triton, and RAPIDS are presented exclusively as a technical showcase for AI infrastructure positioning and awareness, and are not deployed as runtime dependencies inside the core Torvexsa web application.
-        </p>
-        <div style="text-align:center;margin-top:20px;">
-          <a class="btn-x btn-x--accent" href="{{ route('vexai.show') }}">Explore VexAI v1 Chat Demo</a>
-        </div>
-      </div>
-    </section>
-
     <!-- ===== Stats Band ===== -->
     <section class="sec--tight" aria-label="Platform highlights">
       <div class="wrap">
@@ -653,9 +561,58 @@
       </div>
     </section>
 
-    <!-- ===== Leadership & Governance Spotlight ===== -->
-    <section class="sec pt-0">
+    <!-- ===== Testimonials Section (#testimonials) ===== -->
+    <section class="sec pt-0" id="testimonials">
       <div class="wrap">
+        <div class="sec-head sec-head--center">
+          <span class="eyebrow">Testimonials</span>
+          <h2>What Teams Say About <span class="serif grad-text">Torvexsa</span></h2>
+        </div>
+
+        <div class="industries" style="margin-bottom:28px;">
+          <article class="industry">
+            <div class="industry__top">
+              <span class="ico ico--c1">DM</span>
+              <span class="pill">★★★★★</span>
+            </div>
+            <div>
+              <p style="font-size:15px;color:var(--heading);font-weight:600;margin-bottom:14px;">
+                “Torvexsa helps us keep service information organised and makes incident reviews easier.”
+              </p>
+              <h3>Daniel Morgan</h3>
+              <p style="margin:0;color:var(--muted);">DevOps Manager, Northbridge Cloud Solutions</p>
+            </div>
+          </article>
+
+          <article class="industry">
+            <div class="industry__top">
+              <span class="ico ico--c2">OB</span>
+              <span class="pill">★★★★★</span>
+            </div>
+            <div>
+              <p style="font-size:15px;color:var(--heading);font-weight:600;margin-bottom:14px;">
+                “Managing incident records is easier when important updates are available in one place.”
+              </p>
+              <h3>Olivia Bennett</h3>
+              <p style="margin:0;color:var(--muted);">Site Reliability Engineer, BluePeak Technologies</p>
+            </div>
+          </article>
+
+          <article class="industry">
+            <div class="industry__top">
+              <span class="ico ico--c4">EP</span>
+              <span class="pill">★★★★★</span>
+            </div>
+            <div>
+              <p style="font-size:15px;color:var(--heading);font-weight:600;margin-bottom:14px;">
+                “The platform gives our team a clearer way to review service activities and responsibilities.”
+              </p>
+              <h3>Ethan Parker</h3>
+              <p style="margin:0;color:var(--muted);">Cloud Operations Lead, Vertex Digital Systems</p>
+            </div>
+          </article>
+        </div>
+
         <div class="spot">
           <div class="spot__media">
             <span class="spot__sticker">Founded 07 Nov 2023</span>
@@ -670,7 +627,7 @@
 
           <div>
             <blockquote class="spot__quote">
-              “Reliability improves when every service has a clear owner, every incident has a structured record, and every team shares the same history.”
+              “Torvexsa helps teams manage cloud services, track incidents, and keep operational information organised in one place.”
             </blockquote>
             <div class="spot__facts">
               <div><b>SL + USA</b>Dual presence</div>
@@ -713,40 +670,52 @@
         <div class="tiers">
           <article class="tier">
             <div class="tier__top"><h3>Starter</h3><span>For growing DevOps teams</span></div>
-            <div class="tier__price"><span data-month="$199" data-year="$166">$199</span><small>/mo</small></div>
-            <span class="tier__billed" data-month="Billed monthly" data-year="Billed $1,990 yearly">Billed monthly</span>
+            <div class="tier__price"><span data-month="$49" data-year="$41">$49</span><small>/month</small></div>
+            <span class="tier__billed" data-month="Billed monthly" data-year="Billed $490 yearly">Billed monthly</span>
             <ul class="tier__list">
-              <li>✓ Up to 25 registered services</li>
-              <li>✓ Up to 10 responder seats</li>
-              <li>✓ Incident &amp; operational event logs</li>
-              <li>✓ Standard email support</li>
+              <li>✓ Basic service management</li>
+              <li>✓ Incident recording</li>
+              <li>✓ Service ownership</li>
+              <li>✓ Incident tracking</li>
+              <li>✓ Activity records</li>
+              <li>✓ Incident history</li>
+              <li>✓ Basic reports</li>
+              <li>✓ Email support</li>
             </ul>
             <a class="btn-x btn-x--ghost" href="#contact">Get Started</a>
           </article>
 
           <article class="tier tier--hot">
-            <span class="tier__sticker">Most popular</span>
-            <div class="tier__top"><h3>Professional</h3><span>Expanded analytics &amp; history</span></div>
-            <div class="tier__price"><span data-month="$499" data-year="$416">$499</span><small>/mo</small></div>
-            <span class="tier__billed" data-month="Billed monthly" data-year="Billed $4,990 yearly">Billed monthly</span>
+            <span class="tier__sticker">Popular choice</span>
+            <div class="tier__top"><h3>Professional</h3><span>Expanded analytics &amp; coordination</span></div>
+            <div class="tier__price"><span data-month="$199" data-year="$166">$199</span><small>/month</small></div>
+            <span class="tier__billed" data-month="Billed monthly" data-year="Billed $1,990 yearly">Billed monthly</span>
             <ul class="tier__list">
-              <li>✓ Up to 150 registered services</li>
-              <li>✓ Unlimited responder seats</li>
-              <li>✓ Expanded reliability analytics &amp; SLA exports</li>
-              <li>✓ Full audit history &amp; dependency mapping</li>
+              <li>✓ Everything in Starter</li>
+              <li>✓ Extended service management</li>
+              <li>✓ Advanced incident tracking</li>
+              <li>✓ Detailed incident history</li>
+              <li>✓ Operational reports</li>
+              <li>✓ Team coordination</li>
+              <li>✓ Extended reporting</li>
+              <li>✓ Priority support</li>
             </ul>
             <a class="btn-x btn-x--accent" href="#contact">Request Pro Demo</a>
           </article>
 
           <article class="tier">
-            <div class="tier__top"><h3>Enterprise</h3><span>Advanced governance &amp; RBAC</span></div>
-            <div class="tier__price"><span data-month="$999" data-year="$833">$999</span><small>/mo</small></div>
-            <span class="tier__billed" data-month="Billed monthly" data-year="Billed $9,990 yearly">Billed monthly</span>
+            <div class="tier__top"><h3>Enterprise</h3><span>Organisation-wide visibility</span></div>
+            <div class="tier__price"><span data-month="Custom" data-year="Custom">Custom</span><small> Pricing</small></div>
+            <span class="tier__billed" data-month="Tailored annual contract" data-year="Tailored annual contract">Tailored annual contract</span>
             <ul class="tier__list">
-              <li>✓ Unlimited services &amp; environments</li>
-              <li>✓ Multi-organization workspaces &amp; RBAC</li>
-              <li>✓ Custom compliance &amp; incident reports</li>
-              <li>✓ Dedicated onboarding &amp; support</li>
+              <li>✓ Everything in Professional</li>
+              <li>✓ Custom service management</li>
+              <li>✓ Flexible team access</li>
+              <li>✓ Organisation-wide visibility</li>
+              <li>✓ Extended reports</li>
+              <li>✓ Custom onboarding</li>
+              <li>✓ Dedicated assistance</li>
+              <li>✓ Flexible support</li>
             </ul>
             <a class="btn-x btn-x--ghost" href="#contact">Contact Sales</a>
           </article>
@@ -759,8 +728,8 @@
       <div class="wrap">
         <div class="faq-grid">
           <div>
-            <span class="eyebrow">FAQ</span>
-            <h2>Questions, <span class="serif grad-text">answered</span></h2>
+            <span class="eyebrow">Frequently Asked Questions</span>
+            <h2>Clear Answers for <span class="serif grad-text">Better Cloud Operations</span></h2>
             <p>Everything engineering leaders ask before adopting Torvexsa.</p>
             <div class="ring">
               <b class="ring__name">Torvexsa Operations Desk</b>
@@ -774,24 +743,28 @@
           <div class="ask">
             <div class="ask__body">
               <details class="ask__item" open>
-                <summary>What does Torvexsa manage in the initial platform?</summary>
-                <p>Torvexsa provides a centralized workspace for service and infrastructure inventories, incident lifecycle records, operational events (deployments, maintenance, config changes), reliability analytics, and role-based audit histories.</p>
+                <summary>1. What is Torvexsa?</summary>
+                <p>Torvexsa is a cloud reliability and incident intelligence platform that helps teams organise service information and manage incidents in one workspace.</p>
               </details>
               <details class="ask__item">
-                <summary>Does Torvexsa require live cloud agent installation to get started?</summary>
-                <p>No. The core platform focuses on structured incident, service, and operational event management backed by a clean PHP/Laravel and SQL database—without requiring invasive infrastructure agents.</p>
+                <summary>2. Who can use Torvexsa?</summary>
+                <p>It is designed for cloud operations teams, engineers, incident responders, service owners, and administrators.</p>
               </details>
               <details class="ask__item">
-                <summary>How are NVIDIA technologies used on this page?</summary>
-                <p>NeMo Agent Toolkit, Nemotron, NIM, Triton, and RAPIDS are showcased exclusively for technical positioning within the AI infrastructure ecosystem, rather than as runtime components of the core web application.</p>
+                <summary>3. How does Torvexsa help manage incidents?</summary>
+                <p>It helps teams record incidents, track updates, review progress, and maintain incident histories.</p>
               </details>
               <details class="ask__item">
-                <summary>What user roles does Torvexsa support?</summary>
-                <p>Torvexsa supports role-based access control for Administrators, Engineers, Incident Responders, and Service Owners, with full activity logging.</p>
+                <summary>4. Can teams track service and infrastructure information?</summary>
+                <p>Yes. Teams can organise service records, infrastructure details, and related operational information in one place.</p>
               </details>
               <details class="ask__item">
-                <summary>How long does onboarding take?</summary>
-                <p>Teams typically configure their service registry, environments, and incident workflows within 7 working days.</p>
+                <summary>5. Does Torvexsa support different user access levels?</summary>
+                <p>Yes. It supports different roles, including Administrators, Engineers, Incident Responders, and Service Owners.</p>
+              </details>
+              <details class="ask__item">
+                <summary>6. Can teams review previous operational activities?</summary>
+                <p>Yes. Teams can review recorded activities such as deployments, maintenance, configuration changes, and incident updates.</p>
               </details>
             </div>
           </div>
@@ -834,9 +807,9 @@
                 <div class="form-field">
                   <label for="demoPlan">Plan Interest</label>
                   <select id="demoPlan" name="plan_interest">
-                    <option value="Professional">Professional ($499/mo)</option>
-                    <option value="Starter">Starter ($199/mo)</option>
-                    <option value="Enterprise">Enterprise ($999/mo)</option>
+                    <option value="Professional">Professional ($199/month)</option>
+                    <option value="Starter">Starter ($49/month)</option>
+                    <option value="Enterprise">Enterprise (Custom Pricing)</option>
                   </select>
                 </div>
                 <div class="form-field form-field--full">
@@ -882,7 +855,7 @@
             Torvexsa
           </a>
           <p style="font-size:14px;">
-            AI Cloud Reliability &amp; Incident Intelligence Platform. Founded 07 November 2023 by <strong>Tharunika Yazhini</strong>.
+            Torvexsa helps teams manage cloud services, track incidents, and keep operational information organised in one place. Founded 07 November 2023 by <strong>Tharunika Yazhini</strong>.
           </p>
           <p style="font-size:13px;color:rgba(255,255,255,0.65);">
             <strong>Sri Lanka:</strong> Torvexsa Digital Solutions (Pvt) Ltd, 18, Lake Road, Batticaloa, Eastern Province, Sri Lanka · +94 75 313 8691<br>
@@ -896,7 +869,7 @@
             <li><a href="#platform">Workspace Hub</a></li>
             <li><a href="#capabilities">Capabilities</a></li>
             <li><a href="#incident-lab">Incident Lab</a></li>
-            <li><a href="#nvidia-showcase">NVIDIA Showcase</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
           </ul>
         </div>
 
