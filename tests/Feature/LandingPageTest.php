@@ -23,6 +23,10 @@ class LandingPageTest extends TestCase
         $response->assertSee('Daniel Morgan');
         $response->assertSee('$49');
         $response->assertSee('Tharunika Yazhini');
+        $response->assertSee('https://www.facebook.com/zorviga/');
+        $response->assertSee('https://www.youtube.com/@zorviga');
+        $response->assertSee('https://medium.com/@zorviga');
+        $response->assertSee('rel="nofollow noopener noreferrer"', false);
         $response->assertDontSee('id="nvidia-showcase"');
     }
 

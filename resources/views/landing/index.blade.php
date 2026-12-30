@@ -785,6 +785,7 @@
               <li>✓ Role-Based Access</li>
               <li>✓ 7-Day Onboarding</li>
             </ul>
+            @include('components.social-links')
           </div>
 
           <div class="cta__book">
@@ -861,6 +862,7 @@
             <strong>Sri Lanka:</strong> Torvexsa Digital Solutions (Pvt) Ltd, 18, Lake Road, Batticaloa, Eastern Province, Sri Lanka · +94 75 313 8691<br>
             <strong>USA:</strong> Torvexsa Digital Solutions Inc., 350 South Grand Avenue, Los Angeles, CA 90071, USA · +1 253 349 9538
           </p>
+          @include('components.social-links')
         </div>
 
         <div>
