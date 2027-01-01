@@ -218,6 +218,16 @@
     </section>
   </main>
 
+  <footer class="footer" style="padding:36px 0;">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;">
+      <div>
+        <strong style="color:#fff;">Torvexsa</strong>
+        <span style="font-size:13px;color:rgba(255,255,255,0.68);margin-left:10px;">VexAI v1 Chat Demo · https://torvexsa.net</span>
+      </div>
+      @include('components.social-links')
+    </div>
+  </footer>
+
   <script>
     const responses = {
       'Analyze INC-4092 Edge API Gateway latency spike':

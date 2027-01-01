@@ -26,6 +26,7 @@
       </div>
       <div style="font-size:13px;color:rgba(255,255,255,0.65);">
         Torvexsa Digital Solutions · Founded 07 Nov 2023 · SL &amp; USA
+        @include('components.social-links')
       </div>
     </div>
 
