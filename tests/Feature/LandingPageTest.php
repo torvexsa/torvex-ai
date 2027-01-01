@@ -28,6 +28,9 @@ class LandingPageTest extends TestCase
         $response->assertSee('https://www.youtube.com/@Torvexsa');
         $response->assertSee('https://www.linkedin.com/company/torvexsa/');
         $response->assertSee('rel="nofollow noopener noreferrer"', false);
+        $response->assertSee('images/favicon.svg');
+        $response->assertSee('images/logo.svg');
+        $response->assertSee('images/testimonials/daniel-morgan.svg');
         $response->assertDontSee('id="nvidia-showcase"');
     }
 

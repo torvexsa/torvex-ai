@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Torvexsa — AI Cloud Reliability & Incident Intelligence Platform. Manage infrastructure services, incident records, operational events, and reliability trends in one structured workspace.">
   <title>Torvexsa — AI Cloud Reliability &amp; Incident Intelligence Platform</title>
+  <link rel="icon" type="image/svg+xml" href="{{ asset('images/favicon.svg') }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
@@ -17,13 +18,7 @@
   <header class="site-header">
     <div class="site-header__inner">
       <a class="brand" href="{{ route('home') }}" aria-label="Torvexsa home">
-        <span class="brand__mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/>
-            <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>
-          </svg>
-        </span>
-        Torvexsa
+        <img src="{{ asset('images/logo.svg') }}" alt="Torvexsa" style="height:38px;width:auto;">
       </a>
 
       <nav class="menu" id="mainMenu" aria-label="Main navigation">
@@ -572,7 +567,7 @@
         <div class="industries" style="margin-bottom:28px;">
           <article class="industry">
             <div class="industry__top">
-              <span class="ico ico--c1">DM</span>
+              <img src="{{ asset('images/testimonials/daniel-morgan.svg') }}" alt="Daniel Morgan" style="width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--line);">
               <span class="pill">★★★★★</span>
             </div>
             <div>
@@ -586,7 +581,7 @@
 
           <article class="industry">
             <div class="industry__top">
-              <span class="ico ico--c2">OB</span>
+              <img src="{{ asset('images/testimonials/olivia-bennett.svg') }}" alt="Olivia Bennett" style="width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--line);">
               <span class="pill">★★★★★</span>
             </div>
             <div>
@@ -600,7 +595,7 @@
 
           <article class="industry">
             <div class="industry__top">
-              <span class="ico ico--c4">EP</span>
+              <img src="{{ asset('images/testimonials/ethan-parker.svg') }}" alt="Ethan Parker" style="width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--line);">
               <span class="pill">★★★★★</span>
             </div>
             <div>
@@ -850,10 +845,7 @@
       <div class="footer__top">
         <div>
           <a class="brand" href="{{ route('home') }}">
-            <span class="brand__mark" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/></svg>
-            </span>
-            Torvexsa
+            <img src="{{ asset('images/logo.svg') }}" alt="Torvexsa" style="height:38px;width:auto;filter:brightness(0) invert(1);">
           </a>
           <p style="font-size:14px;">
             Torvexsa helps teams manage cloud services, track incidents, and keep operational information organised in one place. Founded 07 November 2023 by <strong>Tharunika Yazhini</strong>.

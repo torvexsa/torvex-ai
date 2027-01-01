@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>@yield('title', 'Dashboard') — Torvexsa</title>
+  <link rel="icon" type="image/svg+xml" href="{{ asset('images/favicon.svg') }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
@@ -19,10 +20,7 @@
     <!-- Sidebar -->
     <aside class="px-sidebar" id="pxSidebar">
       <a class="px-brand" href="{{ route('dashboard.index') }}">
-        <span class="px-brand__logo" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/></svg>
-        </span>
-        Torvexsa
+        <img src="{{ asset('images/logo.svg') }}" alt="Torvexsa" style="height:32px;width:auto;">
         <span class="px-brand__badge">OPS</span>
       </a>
 

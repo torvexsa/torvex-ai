@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="VexAI v1 Chat — Torvexsa's interactive AI Incident & Cloud Reliability Assistant showcase powered by Rive state animations and NVIDIA NeMo + NIM.">
   <title>VexAI v1 Chat — Torvexsa AI Demo Showcase</title>
+  <link rel="icon" type="image/svg+xml" href="{{ asset('images/favicon.svg') }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
@@ -96,10 +97,7 @@
   <header class="site-header">
     <div class="site-header__inner">
       <a class="brand" href="{{ route('home') }}">
-        <span class="brand__mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/></svg>
-        </span>
-        Torvexsa
+        <img src="{{ asset('images/logo.svg') }}" alt="Torvexsa" style="height:38px;width:auto;">
       </a>
       <nav class="menu" aria-label="VexAI navigation">
         <ul class="menu__list">
